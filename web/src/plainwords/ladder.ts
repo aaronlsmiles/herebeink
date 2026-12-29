@@ -8,7 +8,7 @@ export const LADDER_NOTES = {
   ladder: [
     "This is a second test, in the same room. I asked Marble to build my room again and again.",
     "Each time, I gave it more photos of the room, all taken from the same spot. The steps go from a single photo up to the whole round view.",
-    "Where you see a photo, Marble was shown that part and kept it in the right place. Where you see a drawing, Marble made it up.",
+    "Where you see a photo, Marble was shown that part and kept it in the right place. Where you see a drawing, Marble made it up, or put it where my scan does not have it.",
   ],
   /** Under the step's readout, while the step's world is drawn. */
   frames: [
@@ -22,7 +22,7 @@ export const LADDER_NOTES = {
   ],
   /** Above the chart. */
   chart: [
-    "The little chart puts each world on its own dot. Further right, Marble was shown more of the room. Higher up, more of its world was made up.",
+    "The little chart puts each world on its own dot. Further right, Marble was shown more of the room. Higher up, more of its world was made up, or not where my scan has it.",
     "The dashed line is as low as a dot could go. It marks the part of the room the photos never showed.",
   ],
   /** Shown only on a step whose world could not be set on the room. */

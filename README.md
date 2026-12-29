@@ -35,7 +35,6 @@ The capture, the trained splat and the Marble world are not in this repository; 
 - Imagined world generated with World Labs Marble (marble-1.1-plus) through the World API; re-rendered in ink by Studio Nephele. The model named here follows the world that is kept; each world is listed in [LICENCES.md](LICENCES.md).
 - Spark (sparkjs.dev, by World Labs), the Gaussian splat renderer for three.js, and three.js itself.
 - LichtFeld Studio, for training the splat.
-- SuperSplat, for cleaning it.
 - Niantic spz, for compressing it.
 - Geist and Geist Mono, the typefaces.
 

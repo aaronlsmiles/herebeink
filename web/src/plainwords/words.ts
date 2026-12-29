@@ -31,7 +31,7 @@ export const CHAPTERS: Chapter[] = [
     title: "Stepping over",
     text: [
       "Now you're standing in the guess. Marble made all of this up from one photo.",
-      "There is a real hallway out there. I filmed it too, but I kept that film back. Later I'll check the guess against it.",
+      "There is a real hallway out there. I filmed it too, but I kept that film back. I have since used it to check Marble’s guesses: open the ladder and turn on the red pen.",
       "The page draws the guess as you move. Darker parts get more pen strokes, in rows. Edges get a pen outline that stays the same thickness, however close you get.",
       "The made-up part is small: about a metre of hallway, and a hint of where it turns.",
     ],

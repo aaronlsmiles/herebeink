@@ -7,7 +7,7 @@ export const STATEMENT = [
   "The drawing is what the model made up beyond it.",
 ];
 export const PEN_LINE_SENTENCE = "The pen line on the floor is where one ends and the other begins.";
-export const DEVICE_LINE = "Measured on an iPhone 15 Pro. Android phones are not supported yet.";
+export const DEVICE_LINE = "Measured on an iPhone 15 Pro. Android phones are not tested yet.";
 /**
  * The design pass's verdict on the ink (kill rule 2): it reads as a filter, so the page says so beside the ink
  * rather than hiding it. LOG.md, 22 Nov, has the five views it was judged at.

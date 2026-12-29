@@ -77,7 +77,7 @@ Both films carry a score made with Suno on Aaron's Pro plan and downloaded withi
 | LichtFeld Studio | GPL-3.0 | Trains the splat; run as a tool, none of its code is in this repo |
 | Spark (`@sparkjsdev/spark`, World Labs) | MIT | The splat renderer in the viewer, bundled into the page; also writes the SPZ files |
 | three.js | MIT | The viewer's 3D library, bundled into the page |
-| SuperSplat | MIT | Cleans the splat; run as a tool |
+| SuperSplat | MIT | Available in the pipeline; not used on the published splat |
 | SPZ format (Niantic) | MIT | The splats' file format for the web (written with Spark's encoder) |
 | Geist and Geist Mono | SIL Open Font License 1.1 | The page's typefaces, self-hosted; the licence is `web/public/fonts/OFL.txt` |
 | COLMAP | BSD-3-Clause | Reconstructs camera poses; run as a tool |

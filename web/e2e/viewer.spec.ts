@@ -45,7 +45,7 @@ test("loads the fixture, shows the first splats quickly on 4G, and keeps the con
   await expect(page.locator(".intro h1")).toHaveText("Here Be Ink");
   await expect(page.locator(".intro .statement")).toContainText("The pen line on the floor is where one ends and the other begins.");
   await expect(page.locator(".intro .credit")).toHaveText("The imagined half was generated with Marble by World Labs, through its World API.");
-  await expect(page.locator(".intro .device")).toContainText("Android phones are not supported yet");
+  await expect(page.locator(".intro .device")).toContainText("Android phones are not tested yet");
   const hud = await page.evaluate(() => (window as any).__hbi.hud());
   expect(hud.splatsLoaded).toBe(185121 + 5779 + 22426);
   expect(errors).toEqual([]);

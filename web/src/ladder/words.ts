@@ -79,7 +79,7 @@ export const CHART = {
 export const LEGEND = {
   heading: "The ladder's key",
   seen: ["Seen", "shown to Marble, and kept where the room is"],
-  imagined: ["Imagined", "made up beyond the photos"],
+  imagined: ["Imagined", "everything except what a photo showed and the world kept within 15 cm of the scan"],
   wrong: ["Imagined and wrong", "made up, and away from where the scan puts the room (with the red pen on); where the scan is unsure, red can be the scan's error"],
   frames: ["Photo frames", "what each photo showed, from where it was taken"],
   line: ["Pen line", "where the seen floor ends"],
