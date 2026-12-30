@@ -110,3 +110,15 @@ Every published media object (splats, previews, film), immutable once listed, wi
 | herebeink/v3/ladder-2/R8/wrong-phone.spz | e1f356e57adbd65fd91fa885d75d24bb14958a129e75f50f8bebe9f7663da1c7 | 2245978 | 2026-11-23 |
 | herebeink/v3/ladder-2/R8/wrong.spz | b5c3a80e7cd2473a0889bcf6afea333c4d70e3eea8d1a95751be67c61f28ee5f | 14367224 | 2026-11-23 |
 | herebeink/v3/ladder-2/ladder.json | d9ae61b5ed822492446ba4f98aad43c2bec892ccb68b12a49375a6947e52418b | 44569 | 2026-11-23 |
+| herebeink/film/v3/herebeink-16x9.mp4 | 18568cb77b666c6b3c4cb1eceef2d8932d3f42177e432c0edaea332dc0a117b8 | 55421407 | 2026-12-16 |
+| herebeink/film/v3/herebeink-9x16.mp4 | b8ae36c3fdcd2e43062021f63c3b1d16a94f5ebdbb706099a1c3eb7bbe063ba3 | 64205932 | 2026-12-16 |
+| herebeink/film/v3/herebeink.srt | 800cb6fc4f640a5dd5d1c1ea471a507721c63d2999cb11148eedf0ab707c1d53 | 1426 | 2026-12-16 |
+| herebeink/film/v3/herebeink.vtt | 620cd6de0b4452fbec801244d31db47d2df9bcebb1f03873fb307f59db91038d | 1434 | 2026-12-16 |
+| herebeink/film/ladder-v3/herebeink-ladder-16x9.mp4 | b74fd2a1e15ce3f2a7c9a6f0eb463feb60c4724dbecbe8ef5d0396c20e5d2820 | 7025294 | 2026-12-16 |
+| herebeink/film/ladder-v3/herebeink-ladder-9x16.mp4 | 8f6d783e7fb78dc671e381a8eb4fca006dda402d25849ad6fe710a8a2f6972ae | 3830427 | 2026-12-16 |
+| herebeink/film/ladder-v3/herebeink-ladder.srt | 73a06e6a254ee18c9d68b0b4367e23f4e0a59526e8362cd469ae6aa5260cbd41 | 765 | 2026-12-16 |
+| herebeink/film/ladder-v3/herebeink-ladder.vtt | b16e7169204c604c6048cc90469d61d101d15bf203d2291b8adb5477030c9ee3 | 773 | 2026-12-16 |
+| herebeink/film/ladder-v4/herebeink-ladder-16x9.mp4 | ec169658c29f63ff480adcdbf78ea676f3e3ec27f57568417e2423c6de309167 | 7095422 | 2026-12-30 |
+| herebeink/film/ladder-v4/herebeink-ladder-9x16.mp4 | cb7577d2adb894c6f4e5d92037b8cd93b88b6584299e7059ebc596d647ce25cf | 3696052 | 2026-12-30 |
+| herebeink/film/ladder-v4/herebeink-ladder.srt | 69044ca0a89a9370fc804c5a6806bb10b2c1a2cc3b5480a41fa7ecf68127e167 | 780 | 2026-12-30 |
+| herebeink/film/ladder-v4/herebeink-ladder.vtt | d311044dfd80bfec94dcfd536429acfea53b2a5167d3f57d22a8b0e60945ba4a | 788 | 2026-12-30 |
